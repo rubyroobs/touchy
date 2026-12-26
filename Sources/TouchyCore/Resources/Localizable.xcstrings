@@ -1,0 +1,1121 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "auth.reason.cached_pin" : {
+      "comment" : "Touch ID / system password prompt reason when releasing a cached security key PIN.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allow this request to receive your cached security key PIN"
+          }
+        }
+      }
+    },
+    "auth.reason.confirm_default" : {
+      "comment" : "Fallback Touch ID / system password prompt reason for SSH key usage confirmations.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Confirm SSH key usage"
+          }
+        }
+      }
+    },
+    "cli.error.daemon_launch_failed" : {
+      "comment" : "CLI stderr message when touchy-askpass fails to launch touchy.app.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "touchy.app is not running and could not be launched automatically."
+          }
+        }
+      }
+    },
+    "cli.error.daemon_timeout" : {
+      "comment" : "CLI stderr message when touchy-askpass times out waiting for touchy.app.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Timed out waiting for touchy.app: %@"
+          }
+        }
+      }
+    },
+    "cli.error.stdout_write_failed" : {
+      "comment" : "CLI stderr message when touchy-askpass cannot write the secret to stdout.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Failed to write response to stdout."
+          }
+        }
+      }
+    },
+    "config.warning.alert.fix_button" : {
+      "comment" : "Primary button in the configuration permissions warning alert that fixes chmod permissions automatically.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fix Permissions"
+          }
+        }
+      }
+    },
+    "config.warning.alert.ignore_button" : {
+      "comment" : "Dismiss button in the configuration permissions warning alert.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ignore"
+          }
+        }
+      }
+    },
+    "config.warning.alert.open_button" : {
+      "comment" : "Secondary button in the configuration permissions warning alert.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open config.toml…"
+          }
+        }
+      }
+    },
+    "config.warning.alert.title" : {
+      "comment" : "Title of the configuration permissions warning alert.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configuration Permissions Warning"
+          }
+        }
+      }
+    },
+    "config.warning.insecure_permissions" : {
+      "comment" : "Warning shown when config.toml or its folder is group- or world-writable.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Config path '%1$@' has loose permissions (%2$@). Run chmod 600 on config.toml (and chmod 700 on its folder) to keep it user-writable only."
+          }
+        }
+      }
+    },
+    "config.warning.untrusted_owner" : {
+      "comment" : "Warning shown when config.toml or its folder is owned by another UID.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Config path '%1$@' is owned by UID %2$u instead of the current user."
+          }
+        }
+      }
+    },
+    "confirm.denied.by_config" : {
+      "comment" : "Denial message when confirmation.default_action is set to deny.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Denied by confirmation.default_action = \"deny\" in config.toml."
+          }
+        }
+      }
+    },
+    "confirm.denied.timeout" : {
+      "comment" : "Denial message when an SSH confirmation prompt times out.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Confirmation prompt timed out."
+          }
+        }
+      }
+    },
+    "ipc.error.shutting_down" : {
+      "comment" : "IPC error returned to touchy-askpass while touchy.app is quitting.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Daemon shutting down."
+          }
+        }
+      }
+    },
+    "menu.accessibility.idle" : {
+      "comment" : "VoiceOver label for the idle menu bar icon.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "touchy idle"
+          }
+        }
+      }
+    },
+    "menu.accessibility.waiting" : {
+      "comment" : "VoiceOver label for the menu bar icon while waiting for security key touch.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "touchy waiting for touch"
+          }
+        }
+      }
+    },
+    "menu.action.approve_launch_at_login" : {
+      "comment" : "Menu item shown when Launch at Login requires approval in System Settings.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Approve Launch at Login in Settings…"
+          }
+        }
+      }
+    },
+    "menu.action.config_warning" : {
+      "comment" : "Menu item shown when config.toml has a permissions warning.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Config Permissions Warning…"
+          }
+        }
+      }
+    },
+    "menu.action.launch_at_login" : {
+      "comment" : "Menu item to toggle Launch at Login.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Launch at Login"
+          }
+        }
+      }
+    },
+    "menu.action.open_config" : {
+      "comment" : "Menu item to open ~/.config/touchy/config.toml in the default editor.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open config.toml…"
+          }
+        }
+      }
+    },
+    "menu.action.quit" : {
+      "comment" : "Menu item to quit the app.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quit touchy"
+          }
+        }
+      }
+    },
+    "menu.action.reload_config" : {
+      "comment" : "Menu item to reload config.toml immediately.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reload Configuration"
+          }
+        }
+      }
+    },
+    "menu.cache.disabled" : {
+      "comment" : "Menu status row when PIN caching is disabled.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PIN cache disabled"
+          }
+        }
+      }
+    },
+    "menu.cache.empty" : {
+      "comment" : "Menu status row when no PINs are currently cached.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No PIN cached"
+          }
+        }
+      }
+    },
+    "menu.cache.summary" : {
+      "comment" : "Menu status row showing cached PIN count without an expiry time.",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "PIN cached"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%1$lld PINs cached"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "menu.cache.summary.with_expiry" : {
+      "comment" : "Menu status row showing cached PIN count and soonest remaining TTL.",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "PIN cached for %2$@"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%1$lld PINs cached for %2$@"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "menu.cache.unavailable" : {
+      "comment" : "Menu status row when PIN caching is unavailable.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PIN cache unavailable"
+          }
+        }
+      }
+    },
+    "menu.remaining.hours" : {
+      "comment" : "Remaining cache TTL formatted as whole hours.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lldh"
+          }
+        }
+      }
+    },
+    "menu.remaining.hours_minutes" : {
+      "comment" : "Remaining cache TTL formatted as hours and minutes.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lldh %2$lldm"
+          }
+        }
+      }
+    },
+    "menu.remaining.minutes" : {
+      "comment" : "Remaining cache TTL formatted as minutes.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lldm"
+          }
+        }
+      }
+    },
+    "menu.remaining.seconds" : {
+      "comment" : "Remaining cache TTL formatted as seconds.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%llds"
+          }
+        }
+      }
+    },
+    "notification.config_warning.title" : {
+      "comment" : "Notification title for configuration permission warnings on launch.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "touchy Configuration Warning"
+          }
+        }
+      }
+    },
+    "notification.touch.body" : {
+      "comment" : "Notification body when a security key waits for touch.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ authentication is waiting for touch"
+          }
+        }
+      }
+    },
+    "notification.touch.title" : {
+      "comment" : "Notification title when a security key waits for touch.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Touch Security Key"
+          }
+        }
+      }
+    },
+    "prompt.button.allow" : {
+      "comment" : "Approve just this SSH request.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allow Once"
+          }
+        }
+      }
+    },
+    "prompt.button.cancel" : {
+      "comment" : "Cancel the active request.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel"
+          }
+        }
+      }
+    },
+    "prompt.button.close" : {
+      "comment" : "Dismiss when the PIN is locked.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Close"
+          }
+        }
+      }
+    },
+    "prompt.button.continue" : {
+      "comment" : "Submit a passphrase, response or unverified PIN.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continue"
+          }
+        }
+      }
+    },
+    "prompt.button.no" : {
+      "comment" : "Answer a yes/no question in the negative.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No"
+          }
+        }
+      }
+    },
+    "prompt.button.ok" : {
+      "comment" : "Default affirmative button for GnuPG prompts and notices.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        }
+      }
+    },
+    "prompt.button.unlock" : {
+      "comment" : "Submit the security key PIN.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unlock"
+          }
+        }
+      }
+    },
+    "prompt.button.verifying" : {
+      "comment" : "PIN verification in progress.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verifying…"
+          }
+        }
+      }
+    },
+    "prompt.button.yes" : {
+      "comment" : "Answer a yes/no question in the affirmative.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yes"
+          }
+        }
+      }
+    },
+    "prompt.cache.remember_format" : {
+      "comment" : "Cache with user authentication on each reuse.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remember for %@ and verify each use"
+          }
+        }
+      }
+    },
+    "prompt.cache.remember_no_auth_format" : {
+      "comment" : "Cache up to the configured duration or key removal.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remember for %@ or until unplugged"
+          }
+        }
+      }
+    },
+    "prompt.caller.unknown" : {
+      "comment" : "Caller inspection did not return an executable path.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unknown caller"
+          }
+        }
+      }
+    },
+    "prompt.caller.unknown_advice" : {
+      "comment" : "Shown when the caller could not be identified.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel if you didn’t start this request."
+          }
+        }
+      }
+    },
+    "prompt.caller.unrecognized" : {
+      "comment" : "Heading above an executable path outside the configured caller list.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unrecognized caller"
+          }
+        }
+      }
+    },
+    "prompt.confirm.default_message" : {
+      "comment" : "Fallback for an empty confirmation.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allow this SSH operation?"
+          }
+        }
+      }
+    },
+    "prompt.confirm.expires" : {
+      "comment" : "Remaining time before automatic denial.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Expires in %@"
+          }
+        }
+      }
+    },
+    "prompt.confirm.gpg_default_message" : {
+      "comment" : "Fallback for an empty GnuPG confirmation.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allow this GnuPG operation?"
+          }
+        }
+      }
+    },
+    "prompt.details.attempts" : {
+      "comment" : "Remaining PIN attempts on the selected device.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Attempts left"
+          }
+        }
+      }
+    },
+    "prompt.details.chain" : {
+      "comment" : "Inspected ancestry of the calling process.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Process chain"
+          }
+        }
+      }
+    },
+    "prompt.details.device" : {
+      "comment" : "Name of the selected key.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Device"
+          }
+        }
+      }
+    },
+    "prompt.details.device_id" : {
+      "comment" : "Identifier for a key with no name.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Device ID"
+          }
+        }
+      }
+    },
+    "prompt.details.executable" : {
+      "comment" : "Path of the program calling askpass.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Executable"
+          }
+        }
+      }
+    },
+    "prompt.details.gpg_request" : {
+      "comment" : "Sanitized text from a GnuPG Pinentry request.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GnuPG prompt"
+          }
+        }
+      }
+    },
+    "prompt.details.label" : {
+      "comment" : "Show or hide request information.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Details"
+          }
+        }
+      }
+    },
+    "prompt.details.request" : {
+      "comment" : "Sanitized text from the request.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SSH prompt"
+          }
+        }
+      }
+    },
+    "prompt.details.unavailable" : {
+      "comment" : "A detail could not be determined.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unavailable"
+          }
+        }
+      }
+    },
+    "prompt.device.label" : {
+      "comment" : "Device picker for PIN verification and caching.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verify PIN with"
+          }
+        }
+      }
+    },
+    "prompt.device.probe_explanation" : {
+      "comment" : "The argument is the name of the caller receiving the PIN.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "touchy will send the PIN to %@ without verifying or remembering it."
+          }
+        }
+      }
+    },
+    "prompt.device.probe_unavailable" : {
+      "comment" : "Unable to verify the PIN locally.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Can’t check this PIN"
+          }
+        }
+      }
+    },
+    "prompt.device.unnamed" : {
+      "comment" : "Short name when the key has no alias, product name or manufacturer.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FIDO2 Key"
+          }
+        }
+      }
+    },
+    "prompt.error.repeat_mismatch" : {
+      "comment" : "Shown when the two passphrase fields do not match during GPG SETREPEAT.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Passphrases do not match."
+          }
+        }
+      }
+    },
+    "prompt.host.check" : {
+      "comment" : "Shown above the host key fingerprint.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SSH can’t verify this host’s identity. Check the fingerprint before connecting."
+          }
+        }
+      }
+    },
+    "prompt.host.fingerprint" : {
+      "comment" : "%@ is the SSH host key algorithm.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ fingerprint"
+          }
+        }
+      }
+    },
+    "prompt.placeholder.fido_pin" : {
+      "comment" : "PIN entry field.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PIN"
+          }
+        }
+      }
+    },
+    "prompt.placeholder.passphrase" : {
+      "comment" : "SSH passphrase field.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Passphrase"
+          }
+        }
+      }
+    },
+    "prompt.placeholder.repeat" : {
+      "comment" : "Fallback placeholder for the repeat passphrase field in GPG Pinentry.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Repeat passphrase"
+          }
+        }
+      }
+    },
+    "prompt.placeholder.response" : {
+      "comment" : "Generic SSH authentication field.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Response"
+          }
+        }
+      }
+    },
+    "prompt.retries" : {
+      "comment" : "Remaining FIDO2 PIN attempts on the selected key.",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "1 attempt left"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld attempts left"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "prompt.title.challenge" : {
+      "comment" : "Title for an arbitrary SSH authentication challenge.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SSH Authentication"
+          }
+        }
+      }
+    },
+    "prompt.title.confirm" : {
+      "comment" : "Title on SSH confirmation prompts.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allow SSH Key Use?"
+          }
+        }
+      }
+    },
+    "prompt.title.enter_device_pin" : {
+      "comment" : "PIN title when the selected key cannot verify locally.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter PIN for %@"
+          }
+        }
+      }
+    },
+    "prompt.title.fido_pin" : {
+      "comment" : "PIN title when no single key can be named.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter Security Key PIN"
+          }
+        }
+      }
+    },
+    "prompt.title.gpg_confirm" : {
+      "comment" : "Default title on GnuPG confirmation prompts.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GnuPG Confirmation"
+          }
+        }
+      }
+    },
+    "prompt.title.gpg_message" : {
+      "comment" : "Default title on GnuPG informational message prompts.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GnuPG Notice"
+          }
+        }
+      }
+    },
+    "prompt.title.gpg_new_passphrase" : {
+      "comment" : "Default title on GnuPG prompts requesting a new repeated passphrase.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create Passphrase"
+          }
+        }
+      }
+    },
+    "prompt.title.gpg_passphrase" : {
+      "comment" : "Default title on GnuPG passphrase prompts.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unlock OpenPGP Key"
+          }
+        }
+      }
+    },
+    "prompt.title.gpg_pin" : {
+      "comment" : "Default title on GnuPG OpenPGP smartcard PIN prompts.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter OpenPGP PIN"
+          }
+        }
+      }
+    },
+    "prompt.title.passphrase" : {
+      "comment" : "Title on SSH key passphrase prompts.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter Passphrase"
+          }
+        }
+      }
+    },
+    "prompt.title.question" : {
+      "comment" : "Title for an SSH question with explicit yes/no choices.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SSH Confirmation"
+          }
+        }
+      }
+    },
+    "prompt.title.trust_host" : {
+      "comment" : "First connection to an unverified SSH host.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trust this host?"
+          }
+        }
+      }
+    },
+    "prompt.title.unlock_device" : {
+      "comment" : "PIN title including the connected key name.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unlock %@"
+          }
+        }
+      }
+    },
+    "prompt.warning.entry_unavailable" : {
+      "comment" : "Secure keyboard input could not be enabled.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entry unavailable"
+          }
+        }
+      }
+    },
+    "prompt.warning.inactive" : {
+      "comment" : "The prompt lost keyboard focus.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select this window to resume."
+          }
+        }
+      }
+    },
+    "prompt.warning.incorrect_last_attempt" : {
+      "comment" : "Warning after a failed attempt with one remaining.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Incorrect PIN. One attempt left."
+          }
+        }
+      }
+    },
+    "prompt.warning.last_attempt" : {
+      "comment" : "Title of the final attempt warning.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "One attempt left."
+          }
+        }
+      }
+    },
+    "prompt.warning.last_retry" : {
+      "comment" : "Warning below the field on the last PIN attempt.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "One more incorrect entry will lock the FIDO2 PIN."
+          }
+        }
+      }
+    },
+    "prompt.warning.locked" : {
+      "comment" : "Heading when there are no PIN attempts left.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PIN locked"
+          }
+        }
+      }
+    },
+    "prompt.warning.retry_request" : {
+      "comment" : "Instructions for retrying a failed request.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel this request and try again."
+          }
+        }
+      }
+    },
+    "verify.error.invalid_length" : {
+      "comment" : "Error shown when the entered PIN is shorter or longer than the key allows.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PIN must be between %1$lld and %2$lld characters."
+          }
+        }
+      }
+    },
+    "verify.error.invalid_pin.generic" : {
+      "comment" : "Error shown when CTAP2 rejects the PIN and retry count is unavailable.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Incorrect PIN. Try again."
+          }
+        }
+      }
+    },
+    "verify.error.invalid_pin.remaining" : {
+      "comment" : "Error shown when CTAP2 rejects the PIN and reports remaining attempts.",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Incorrect PIN. 1 attempt remaining before lockout."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Incorrect PIN. %lld attempts remaining."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "verify.error.pin_auth_blocked" : {
+      "comment" : "Error shown when CTAP2 reports temporary PIN lockout requiring replug.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Too many wrong attempts. Unplug and replug your security key, then try again."
+          }
+        }
+      }
+    },
+    "verify.error.pin_blocked" : {
+      "comment" : "Error shown when CTAP2 reports permanent PIN lockout requiring reset.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Security key FIDO2 PIN is locked and must be reset."
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

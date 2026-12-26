@@ -1,0 +1,41 @@
+[tools]
+hk = "2.18.0"
+pkl = "0.28.2"
+shellcheck = "0.10.0"
+actionlint = "1.7.7"
+
+[tasks.build]
+description = "Build Swift package in debug configuration"
+run = "swift build"
+
+[tasks.test]
+description = "Run Swift test suite in debug configuration"
+run = "swift test"
+
+[tasks."test:release"]
+description = "Run Swift test suite in release configuration"
+run = "swift test -c release"
+
+[tasks.bundle]
+description = "Build and sign Apple Silicon (arm64) macOS .app bundle"
+run = "./scripts/bundle.sh"
+
+[tasks.zip]
+description = "Package built touchy.app into a zip archive"
+run = 'VERSION="${VERSION:-$(plutil -extract CFBundleShortVersionString raw build/touchy.app/Contents/Info.plist)}" && ditto -c -k --keepParent build/touchy.app "build/touchy-${VERSION}.zip"'
+
+[tasks.format]
+description = "Format all Swift files using Xcode's built-in swift format"
+run = "swift format format --in-place --recursive --configuration .swift-format Sources Tests Package.swift"
+
+[tasks."format:check"]
+description = "Check Swift formatting without modifying files"
+run = "swift format lint --strict --recursive --configuration .swift-format Sources Tests Package.swift"
+
+[tasks.lint]
+description = "Run all hk lint checks"
+run = "hk check --all"
+
+[tasks."hooks:install"]
+description = "Install hk git hooks backed by mise"
+run = "hk install --mise"

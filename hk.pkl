@@ -1,0 +1,26 @@
+amends "hk:/Config.pkl"
+import "hk:/Builtins.pkl"
+
+local swiftFiles = List("Sources/**/*.swift", "Tests/**/*.swift", "Package.swift")
+
+local linters = new Mapping<String, Step> {
+    ["swift-format"] {
+        glob = swiftFiles
+        check = "swift format lint --strict --configuration .swift-format -- {{files}}"
+        fix = "swift format format --in-place --configuration .swift-format -- {{files}}"
+        batch = true
+    }
+    ["shellcheck"] = Builtins.shellcheck
+    ["actionlint"] = Builtins.actionlint
+}
+
+hooks {
+    ["pre-commit"] {
+        fix = true
+        stash = "git"
+        steps = linters
+    }
+    ["check"] {
+        steps = linters
+    }
+}

@@ -1,0 +1,52 @@
+# touchy configuration
+# Location: ~/.config/touchy/config.toml
+# Keep this file user-writable only (chmod 600). Never store PINs here.
+
+[cache]
+# Cached PINs live only in RAM sealed by Secure Enclave and are evicted when
+# the key is unplugged, when ttl expires, or on quit.
+enabled = true
+ttl = "15m"
+# Set to true to also require Touch ID / password before releasing a cached PIN.
+require_touch_id = false
+
+[askpass]
+# Require manual PIN entry if the caller is not in trusted_callers.
+confirm_unknown_callers = true
+# Bare names match Apple-signed system binaries; Homebrew OpenSSH paths are included by default.
+trusted_callers = [
+    "ssh",
+    "ssh-add",
+    "ssh-agent",
+    "ssh-keygen",
+    "ssh-sk-helper",
+    "/opt/homebrew/opt/openssh/bin/ssh",
+    "/opt/homebrew/opt/openssh/bin/ssh-add",
+    "/opt/homebrew/opt/openssh/bin/ssh-agent",
+    "/opt/homebrew/opt/openssh/bin/ssh-keygen",
+    "/opt/homebrew/opt/openssh/libexec/ssh-sk-helper",
+]
+
+[pinentry]
+# Recognized gpg-agent paths for GnuPG Pinentry caller badges.
+trusted_callers = [
+    "/opt/homebrew/opt/gnupg/bin/gpg-agent",
+    "/opt/homebrew/bin/gpg-agent",
+    "/opt/local/bin/gpg-agent",
+]
+
+[confirmation]
+# Behavior for SSH_ASKPASS_PROMPT=confirm (for example ssh-add -c): "prompt" or "deny".
+default_action = "prompt"
+require_touch_id = false
+timeout = "60s"
+
+[devices.aliases]
+# "1050:0407:12345678" = "Work YubiKey 5C"
+
+[devices.preferences]
+# "~/.ssh/id_ed25519_sk" = "1050:0407:12345678"
+
+[log_stream]
+# predicate = ""
+no_filter = false
